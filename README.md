@@ -1,22 +1,11 @@
 # Hi, I'm Adrián 👋
 
-**Ph.D. student in Computer Architecture** at the University of Murcia (CAPS Research Group). C++ enjoyer.
+**Ph.D. student in Computer Architecture** at the University of Murcia (CAPS Research Group)
 
 - 🔬 Research: sparse DNN hardware accelerators for the edge and specialized memory hierarchies
-- 🛠️ Now: building the **RedSTONNE** simulator and **senmu**, a NES emulator in C++
+- 🛠️ Current **STONNE simulator** maintainer
 - 🎓 Teaching assistant and competitive programming coach
-- 🌐 More at **[adrianfn21.github.io](https://adrianfn21.github.io)**
-
-### 📌 Featured projects
-
-<a href="https://github.com/stonne-simulator/stonne"><img src="https://github-readme-stats.vercel.app/api/pin/?username=stonne-simulator&repo=stonne&hide_border=true" alt="STONNE" /></a>
-<a href="https://github.com/adrianfn21/senmu"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adrianfn21&repo=senmu&hide_border=true" alt="senmu" /></a>
-
-### 📄 Recent papers
-
-- **QuFi:** Adaptive Tiled Gustavson Output Reuse for Edge Sparse DNN Accelerators, *ICCD 2025* ([PDF](https://adrianfn21.github.io/papers/qufi-iccd25.pdf))
-- **Memoria Reconfigurable para Resultados Parciales en Aceleradores de DNN Eficientes**, *Jornadas SARTECO 2026* ([PDF](https://adrianfn21.github.io/papers/memory-js26.pdf))
-
+  
 ### 🤝 Connect
 
 [![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=githubpages&logoColor=white)](https://adrianfn21.github.io)
